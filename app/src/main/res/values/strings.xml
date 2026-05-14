@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Pashu-Aahar</string>
+    <string name="app_tagline">Cattle Nutrition Calculator</string>
+
+    <string name="welcome_msg">Namaste, Farmer! 🙏</string>
+    <string name="welcome_sub">Make balanced feed at home and save money.</string>
+
+    <string name="feature_calculator">Recipe Calculator</string>
+    <string name="feature_calculator_desc">Generate a balanced feed mix for your cow</string>
+    <string name="feature_savings">Cost Savings</string>
+    <string name="feature_savings_desc">Track your savings vs. branded feed</string>
+    <string name="feature_tips">Veterinary Tips</string>
+    <string name="feature_tips_desc">Hygiene, feeding &amp; storage advice</string>
+    <string name="feature_fodder">Fodder Library</string>
+    <string name="feature_fodder_desc">View all local grains &amp; their nutrition</string>
+
+    <string name="select_breed">Step 1: Select Cow Breed</string>
+    <string name="age_weight">Step 2: Age &amp; Body Weight</string>
+    <string name="milk_yield">Step 3: Milk Yield (Litres/day)</string>
+    <string name="age_years">Age (Years)</string>
+    <string name="weight_kg">Body Weight (kg)</string>
+    <string name="current_yield">Current Yield (L)</string>
+    <string name="target_yield">Target Yield (L)</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="generate_recipe">Generate Recipe</string>
+    <string name="step_indicator">Step %1$d of %2$d</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="invalid_input">Invalid input. Please check values.</string>
+
+    <string name="your_recipe">Your Daily Feed Recipe</string>
+    <string name="nutrition_summary">Nutrition Summary</string>
+    <string name="protein_label">Crude Protein:</string>
+    <string name="energy_label">Energy:</string>
+    <string name="protein_value">%.1f%%</string>
+    <string name="energy_value">%.1f MJ</string>
+    <string name="cost_value">₹ %.1f</string>
+    <string name="cost_comparison">Cost Comparison (per day)</string>
+    <string name="home_cost">Home-made Feed:</string>
+    <string name="market_cost">Branded Market Feed:</string>
+    <string name="savings_label">You Save:</string>
+    <string name="profile_summary">%1$s • %2$d kg • Target %3$.1f L milk/day</string>
+
+    <string name="savings_title">Cost Savings Over Time</string>
+    <string name="daily_savings">Daily Savings (₹)</string>
+    <string name="total_savings_7d">Total Savings (last 7 entries)</string>
+    <string name="monthly_estimate">Estimated Monthly Savings</string>
+
+    <string name="vet_tips_title">Veterinary &amp; Care Tips</string>
+    <string name="fodder_library">Fodder Library</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_recipe">Recipe</string>
+    <string name="nav_savings">Savings</string>
+    <string name="nav_tips">Tips</string>
+</resources>
